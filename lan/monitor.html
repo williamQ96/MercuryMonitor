@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mercury Monitor · 监控主机</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head><body>
+<main><section id="monitor" class="stale">
+<header>
+<svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><defs><linearGradient id="planet" x2="1" y2="1"><stop stop-color="#a1e5fc"/><stop offset=".55" stop-color="#539bea"/><stop offset="1" stop-color="#5858ba"/></linearGradient></defs><circle cx="16" cy="16" r="11" fill="url(#planet)"/><path d="M2 17 C-1 29 35 29 32 13" transform="rotate(-33 16 16)" fill="none" stroke="#afdfff" stroke-width="2"/></svg>
+<h1>Mercury Monitor</h1><span id="model">4 GPUs</span>
+<button id="refresh" title="刷新" aria-label="刷新"><svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2 6m2-13v7h-7"/></svg></button>
+<button id="fold" title="展开所有 GPU" aria-label="展开所有 GPU"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>
+</header>
+<div id="cards"></div>
+<footer><span id="state" role="status">连接 监控主机…</span><time id="age"></time></footer>
+</section>
+<nav><span>MERCURY &nbsp; / &nbsp; LAN</span><a href="MercuryMonitor.exe" download>下载 Windows 悬浮窗 ↓</a></nav>
+</main></body></html>
